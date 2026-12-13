@@ -1,4 +1,4 @@
-# LightOS 3 NGENARCH
+# Lightvien 3 NGENARCH
 
 > **New:** apps can now be separate ELF programs with their own address space, run under a
 > preemptive scheduler and show up as files under `/Apps` in the explorer.
